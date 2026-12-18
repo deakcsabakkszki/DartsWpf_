@@ -5,13 +5,23 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:DartsWpf_"
         mc:Ignorable="d"
-        Title="MainWindow" Height="450" Width="800">
+        Title="Darts" Height="600" Width="1000">
     <Grid>
         <Grid.ColumnDefinitions>
             <ColumnDefinition Width="200"/>
             <ColumnDefinition Width="*"/>
         </Grid.ColumnDefinitions>
-        <DataGrid Grid.Column="1" />
+        <DataGrid x:Name="dataGrid" Grid.Column="1" SelectionChanged="kijeloles" />
+        <StackPanel>
+            <Image x:Name="kep" Width="200" />
+            <Label x:Name="nev" Content="Játékos neve" FontSize="20"></Label>
+            <Button Content="Új Játékos" Click="uj" Margin="5"></Button>
+            <Button Content="Játékos Törlése" Click="torles" Margin="5"></Button>
+            <Button Content="Játékos Módosítása" Click="modosit" Margin="5"></Button>
+            <Button Content="Játékos lista frissítése"
+                     Click="frissit" Margin="5"></Button>
+
+        </StackPanel>
 
     </Grid>
 </Window>
